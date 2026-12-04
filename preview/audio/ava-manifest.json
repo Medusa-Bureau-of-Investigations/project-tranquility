@@ -105,10 +105,10 @@
       "chars": 2453
     },
     "site:whats-new": {
-      "file": "audio/ava/site-whats-new-28a94d5116f6.mp3",
-      "hash": "28a94d5116f6877fac6e0facb6c237e21e99660b4bd93bb8a4ec9b71de3b2b66",
-      "bytes": 2975084,
-      "chars": 9783
+      "file": "audio/ava/site-whats-new-d62ad354d9b4.mp3",
+      "hash": "d62ad354d9b47e453c74747b8b4eeeb33c4212425a8ca3d1ff4ad973725b7332",
+      "bytes": 3283724,
+      "chars": 10812
     },
     "page:classified": {
       "file": "audio/ava/page-classified-1d5f5d2e0115.mp3",
@@ -427,6 +427,30 @@
       "hash": "772a279ab7c024472bb8ad9fb16a806bbae7627365f9494c3c105357b6f0cb33",
       "bytes": 1874636,
       "chars": 5974
+    },
+    "site:about": {
+      "file": "audio/ava/site-about-b150801e8422.mp3",
+      "hash": "b150801e8422c2ab8a51a6c1b9d903c56c94c01fce6bdbf590d79a52128fd6c9",
+      "bytes": 329228,
+      "chars": 1057
+    },
+    "site:case-files": {
+      "file": "audio/ava/site-case-files-a190d3378ebd.mp3",
+      "hash": "a190d3378ebd9a10147c27779d68235933af840f11e89c35eda88112c0425a8d",
+      "bytes": 869036,
+      "chars": 2592
+    },
+    "site:all-pages": {
+      "file": "audio/ava/site-all-pages-e66850bb20a7.mp3",
+      "hash": "e66850bb20a70776029885978172267918e1bfa5cab4f1a202606c803edb578a",
+      "bytes": 222860,
+      "chars": 699
+    },
+    "site:measure": {
+      "file": "audio/ava/site-measure-c87e2294dfcf.mp3",
+      "hash": "c87e2294dfcf83af52b8a183eca8c87e2dbb2337d00cc023224de97a5c8c2767",
+      "bytes": 591308,
+      "chars": 1859
     }
   }
 }
