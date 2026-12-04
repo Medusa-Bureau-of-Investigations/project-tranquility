@@ -3,10 +3,10 @@
   "rate": "-6%",
   "clips": {
     "hub": {
-      "file": "audio/ava/hub-5d3e1ad99585.mp3",
-      "hash": "5d3e1ad99585c74b13e52b39ab2a29cadb6ada556b0ed7863b13c3292272c5f3",
-      "bytes": 63884,
-      "chars": 195
+      "file": "audio/ava/hub-0b64d00459e8.mp3",
+      "hash": "0b64d00459e8b81b7f9c3f869a7a5e5a97f9b6e6b94feec53d27fd19fe79be9e",
+      "bytes": 76556,
+      "chars": 242
     },
     "page:brain": {
       "file": "audio/ava/page-brain-1df950cd2b5d.mp3",
@@ -33,10 +33,10 @@
       "chars": 8254
     },
     "page:gaze": {
-      "file": "audio/ava/page-gaze-aadc68a97be2.mp3",
-      "hash": "aadc68a97be2400ae9ed38ae841ea91dbc949a25f7d6bf041af27455e8a55be7",
-      "bytes": 3761996,
-      "chars": 11735
+      "file": "audio/ava/page-gaze-de01193514c3.mp3",
+      "hash": "de01193514c384546fbd93fc9210b1dcad0d64683f20f2ba2973406d2731f6ea",
+      "bytes": 3945452,
+      "chars": 12147
     },
     "page:brain-lab": {
       "file": "audio/ava/page-brain-lab-bcb6f2c9041c.mp3",
@@ -57,10 +57,10 @@
       "chars": 2644
     },
     "page:neuroweapons": {
-      "file": "audio/ava/page-neuroweapons-d93a0fd5cffe.mp3",
-      "hash": "d93a0fd5cffe5ff9819faef9751241ef35d93f2cd8b9dfece82a48f7cc3e32fc",
-      "bytes": 6214604,
-      "chars": 19514
+      "file": "audio/ava/page-neuroweapons-c9c2a4f2cf63.mp3",
+      "hash": "c9c2a4f2cf635637842a56cddd7642927fe7f55a127f4dd79509e3383d1e8d2d",
+      "bytes": 6334412,
+      "chars": 19818
     },
     "page:dangers": {
       "file": "audio/ava/page-dangers-adfad2e25e5e.mp3",
@@ -81,10 +81,10 @@
       "chars": 4250
     },
     "page:subaural": {
-      "file": "audio/ava/page-subaural-884931f04247.mp3",
-      "hash": "884931f0424770eb3e233c531ea1906baacbefc48b02473211514fdfd8964356",
-      "bytes": 14256236,
-      "chars": 46351
+      "file": "audio/ava/page-subaural-12a7659b105b.mp3",
+      "hash": "12a7659b105b9894e92ed31cd0962e52dcb27c62644f297f2a95e748da86a811",
+      "bytes": 14598860,
+      "chars": 47108
     },
     "page:protection": {
       "file": "audio/ava/page-protection-1e79ef7bae78.mp3",
@@ -105,10 +105,10 @@
       "chars": 2453
     },
     "site:whats-new": {
-      "file": "audio/ava/site-whats-new-227dcc6644c9.mp3",
-      "hash": "227dcc6644c92dce0d0394567b151a6ee2f5c2ff379bbc757b5aaef884152dbe",
-      "bytes": 1337132,
-      "chars": 4264
+      "file": "audio/ava/site-whats-new-28a94d5116f6.mp3",
+      "hash": "28a94d5116f6877fac6e0facb6c237e21e99660b4bd93bb8a4ec9b71de3b2b66",
+      "bytes": 2975084,
+      "chars": 9783
     },
     "page:classified": {
       "file": "audio/ava/page-classified-1d5f5d2e0115.mp3",
@@ -123,16 +123,16 @@
       "chars": 118
     },
     "topic:weapons-files/dew": {
-      "file": "audio/ava/topic-weapons-files-dew-cdb9d58ec3c7.mp3",
-      "hash": "cdb9d58ec3c7f5acad7e28dd79c78f8c7f9fa686415046e4fa70956e91a72d73",
-      "bytes": 1601132,
-      "chars": 5170
+      "file": "audio/ava/topic-weapons-files-dew-1c1b1e78a073.mp3",
+      "hash": "1c1b1e78a073f403ba4f6685918ca441070a183c7778e495e6f1e5255a6eab99",
+      "bytes": 1925804,
+      "chars": 5590
     },
     "topic:weapons-files/dazzler": {
-      "file": "audio/ava/topic-weapons-files-dazzler-51b15d9d9d53.mp3",
-      "hash": "51b15d9d9d5392c60a2d15b2727f268c868bd7fb93aefe0cb0cc847f3c3ab744",
-      "bytes": 1050956,
-      "chars": 3374
+      "file": "audio/ava/topic-weapons-files-dazzler-04b60035cc81.mp3",
+      "hash": "04b60035cc81131f5f6bf4b1190e4f6230cc48fa2289d876e4c6b1778f0c8ec8",
+      "bytes": 1124492,
+      "chars": 3494
     },
     "topic:weapons-files/particle": {
       "file": "audio/ava/topic-weapons-files-particle-f6f7b4037178.mp3",
@@ -141,10 +141,10 @@
       "chars": 3051
     },
     "page:weapons-files": {
-      "file": "audio/ava/page-weapons-files-2aada2c11dd3.mp3",
-      "hash": "2aada2c11dd35f7c3d918cda9324da05b48b518ebb689b1541ab594dc07c0a2b",
-      "bytes": 18827468,
-      "chars": 59524
+      "file": "audio/ava/page-weapons-files-9d8547dbd41b.mp3",
+      "hash": "9d8547dbd41b5179745121908d84263e026859db1b93335278ebfbe53335c662",
+      "bytes": 19718924,
+      "chars": 61579
     },
     "topic:weapons-files/discombobulator": {
       "file": "audio/ava/topic-weapons-files-discombobulator-ddf99ef04e4f.mp3",
@@ -159,64 +159,64 @@
       "chars": 3782
     },
     "topic:weapons-files/radiation": {
-      "file": "audio/ava/topic-weapons-files-radiation-11a92eb45159.mp3",
-      "hash": "11a92eb451598ea42b16107b4314f81531a55c461c2dc9e86dd0b30553c214ea",
-      "bytes": 3594476,
-      "chars": 10961
+      "file": "audio/ava/topic-weapons-files-radiation-660c37c3456f.mp3",
+      "hash": "660c37c3456f4c204405f7b97211a53e6224a7c4ef0da0fe6d95202a0001646e",
+      "bytes": 3623564,
+      "chars": 11048
     },
     "topic:gaze/hpm": {
-      "file": "audio/ava/topic-gaze-hpm-df84bc7cfe6f.mp3",
-      "hash": "df84bc7cfe6f0e1545f9bb029e2379ed43ec8a52766854303e2f759760288537",
-      "bytes": 996524,
-      "chars": 3013
+      "file": "audio/ava/topic-gaze-hpm-12a802fa6b00.mp3",
+      "hash": "12a802fa6b00f54f0b945216f231bbca186af746bc6c082fde40c7bf0ff8a923",
+      "bytes": 1032428,
+      "chars": 3080
     },
     "topic:gaze/rf": {
-      "file": "audio/ava/topic-gaze-rf-c5cdd0f2ddec.mp3",
-      "hash": "c5cdd0f2ddec49c0ebd405b64e1801f5f171516ed8af5c5a21d5d92ce1af4910",
-      "bytes": 1181996,
-      "chars": 3772
+      "file": "audio/ava/topic-gaze-rf-24a88e7c1f7a.mp3",
+      "hash": "24a88e7c1f7acf7e1f63149e531b5d9a2cafe1bdfbb71c6b70b97a8fd743f805",
+      "bytes": 1228364,
+      "chars": 3884
     },
     "topic:weapons-files/casefiles": {
-      "file": "audio/ava/topic-weapons-files-casefiles-ae538f5d333b.mp3",
-      "hash": "ae538f5d333be8aa229e9091f8583579b26d0c56e3fd55d4340ee7d92e4bc5ed",
-      "bytes": 3912044,
-      "chars": 12254
+      "file": "audio/ava/topic-weapons-files-casefiles-d6bad1adc140.mp3",
+      "hash": "d6bad1adc140710b1d7eab7f3e9b274d2efda199d9cb7fcd7f4425cced3246e7",
+      "bytes": 3968972,
+      "chars": 12375
     },
     "topic:neuroweapons/neuro": {
-      "file": "audio/ava/topic-neuroweapons-neuro-18600ed21c93.mp3",
-      "hash": "18600ed21c93324fb52aaf2615bcef7953b7dfaecd4ea6dc97d650390dc144ea",
-      "bytes": 2145548,
-      "chars": 6773
+      "file": "audio/ava/topic-neuroweapons-neuro-e6bd717b323d.mp3",
+      "hash": "e6bd717b323dfbffcf57b8204b5b5b580b2bd6c63a97c0272f8cc77b0c0e722e",
+      "bytes": 2228012,
+      "chars": 6975
     },
     "topic:subaural/infrasound": {
-      "file": "audio/ava/topic-subaural-infrasound-2bcaa6b0163a.mp3",
-      "hash": "2bcaa6b0163a04a89c8858e435e6282dc3ff28b13faef4fc6f3f77c3ddbed729",
-      "bytes": 1997228,
-      "chars": 6591
+      "file": "audio/ava/topic-subaural-infrasound-eaa87093f856.mp3",
+      "hash": "eaa87093f85632be90e4456e77eccad30452ea4c5f29b8ab772ef247e8f05fcf",
+      "bytes": 2033612,
+      "chars": 6653
     },
     "topic:subaural/acoustic": {
-      "file": "audio/ava/topic-subaural-acoustic-7dafd633d65e.mp3",
-      "hash": "7dafd633d65ec55a38a600a625be750ab69cb2eb3a01507fe36e506580cf8b25",
-      "bytes": 1321868,
-      "chars": 4104
+      "file": "audio/ava/topic-subaural-acoustic-381f725b658c.mp3",
+      "hash": "381f725b658c576cfb41af1eedba43f65349e54291f2505ba34151aa0073f178",
+      "bytes": 1406252,
+      "chars": 4268
     },
     "topic:subaural/bone-conduction": {
-      "file": "audio/ava/topic-subaural-bone-conduction-58b7049638d7.mp3",
-      "hash": "58b7049638d763df24f691fa4202e5ea3742e6d2e2e887280838c14bb72a953b",
-      "bytes": 718508,
-      "chars": 2502
+      "file": "audio/ava/topic-subaural-bone-conduction-6288da51473c.mp3",
+      "hash": "6288da51473ccd43c46b6379a3e16cefa00a84b723ca142dd4a2039aa61bfaea",
+      "bytes": 757196,
+      "chars": 2589
     },
     "topic:subaural/parametric": {
-      "file": "audio/ava/topic-subaural-parametric-280f5a8a43b6.mp3",
-      "hash": "280f5a8a43b6f0e8f36ea6cbb754c4e0670d79786a6999c55c53d5b7c5c055bf",
-      "bytes": 1589132,
-      "chars": 4946
+      "file": "audio/ava/topic-subaural-parametric-0424f36695f6.mp3",
+      "hash": "0424f36695f6f236f0d589ee088d81ec5d5659dada0b5437151f2876ec6f7f2a",
+      "bytes": 1632332,
+      "chars": 5046
     },
     "topic:subaural/frey-detail": {
-      "file": "audio/ava/topic-subaural-frey-detail-387086c2eb44.mp3",
-      "hash": "387086c2eb44235b7184265c8824ec584a5ea242be1b0dfed05fd69627490c35",
-      "bytes": 1481516,
-      "chars": 4756
+      "file": "audio/ava/topic-subaural-frey-detail-e7dff0fad4ce.mp3",
+      "hash": "e7dff0fad4ce1535a7e423f43d9916f2447b6622d9412cee9237c1c72c377186",
+      "bytes": 1542284,
+      "chars": 4903
     },
     "topic:subaural/mosquito": {
       "file": "audio/ava/topic-subaural-mosquito-958a3e544e4b.mp3",
@@ -237,10 +237,10 @@
       "chars": 2312
     },
     "topic:subaural/side-channel": {
-      "file": "audio/ava/topic-subaural-side-channel-b7d2b371532b.mp3",
-      "hash": "b7d2b371532bed028a0e7441ee22dab0925197738a2f5ae0129fd2605e5c2318",
-      "bytes": 859820,
-      "chars": 2691
+      "file": "audio/ava/topic-subaural-side-channel-febc77bbc1b2.mp3",
+      "hash": "febc77bbc1b20a2d35b6562eff19f101e860dfc41f8bf789e71728786c9a63ad",
+      "bytes": 896108,
+      "chars": 2791
     },
     "topic:subaural/vortex": {
       "file": "audio/ava/topic-subaural-vortex-6a8ca950f1e3.mp3",
@@ -249,22 +249,22 @@
       "chars": 2736
     },
     "topic:mind-control/mc-v2k": {
-      "file": "audio/ava/topic-mind-control-mc-v2k-ca941297915d.mp3",
-      "hash": "ca941297915da912e29fe434b6a42ae34a89de6823ef10fc547d975c29b3efa6",
-      "bytes": 2118668,
-      "chars": 5762
+      "file": "audio/ava/topic-mind-control-mc-v2k-0d544e4fdfc0.mp3",
+      "hash": "0d544e4fdfc028439f1a0c99821f1023e54f4913fd0ec8f729cf138841017bcb",
+      "bytes": 2183756,
+      "chars": 5889
     },
     "topic:mind-control/mc-subliminal": {
-      "file": "audio/ava/topic-mind-control-mc-subliminal-73686ea81337.mp3",
-      "hash": "73686ea8133772b034fcde38b046fea35953098044c34fbec19806c3ac3fe991",
-      "bytes": 1940972,
-      "chars": 5751
+      "file": "audio/ava/topic-mind-control-mc-subliminal-62fd73042aae.mp3",
+      "hash": "62fd73042aae65889b3505e8dad757a124cba875c6222a9e67a735d7fecc051b",
+      "bytes": 1998956,
+      "chars": 5895
     },
     "topic:mind-control/mc-everyday": {
-      "file": "audio/ava/topic-mind-control-mc-everyday-255228178a0d.mp3",
-      "hash": "255228178a0da819eee7e67e178a8ec221a94856c7e5946c26085dcda273dd68",
-      "bytes": 1116236,
-      "chars": 3747
+      "file": "audio/ava/topic-mind-control-mc-everyday-a9c0afda3803.mp3",
+      "hash": "a9c0afda38039de1513f7635f8a15bbf5654ed0218a246e52a9e75dff5327f40",
+      "bytes": 1160588,
+      "chars": 3860
     },
     "record:the-family-jewels": {
       "file": "audio/ava/record-the-family-jewels-9c76c72d3d5d.mp3",
@@ -285,10 +285,10 @@
       "chars": 561
     },
     "topic:mind-control/mc-news": {
-      "file": "audio/ava/topic-mind-control-mc-news-a8d36df6ada5.mp3",
-      "hash": "a8d36df6ada5df741520266b788d1e41265728a6e60689c8cb450639789fb4b4",
-      "bytes": 1628588,
-      "chars": 5406
+      "file": "audio/ava/topic-mind-control-mc-news-57af029594df.mp3",
+      "hash": "57af029594dffcca03a67172bc37fa20a6e89cf6eb7792d891e6227a1d0b982c",
+      "bytes": 1673804,
+      "chars": 5517
     },
     "record:cia-and-the-media-church-committee": {
       "file": "audio/ava/record-cia-and-the-media-church-committee-18e3aef38935.mp3",
@@ -315,16 +315,16 @@
       "chars": 647
     },
     "topic:mind-control/mc-law": {
-      "file": "audio/ava/topic-mind-control-mc-law-b94667b39858.mp3",
-      "hash": "b94667b398589228fe6bdc8ee45ed777ae67dab0c0830e41076b0685b9c93222",
-      "bytes": 3201356,
-      "chars": 9777
+      "file": "audio/ava/topic-mind-control-mc-law-6ded21f2bd7a.mp3",
+      "hash": "6ded21f2bd7a0de418b3b53ee4635cba24db9afc0c1961a6302aaad232d1cfb7",
+      "bytes": 3232172,
+      "chars": 9832
     },
     "topic:mind-control/mc-harm": {
-      "file": "audio/ava/topic-mind-control-mc-harm-9d3ccc681f66.mp3",
-      "hash": "9d3ccc681f664b43c5e0bb7abc0ca3834f201a0e6af1f68fd7eab3dab4149ff0",
-      "bytes": 2348492,
-      "chars": 7163
+      "file": "audio/ava/topic-mind-control-mc-harm-17964c916899.mp3",
+      "hash": "17964c916899fcd0281f7bf03ca9121d384345377146c15a74615288a3559d1c",
+      "bytes": 2388812,
+      "chars": 7271
     },
     "topic:weapons-files/hidden": {
       "file": "audio/ava/topic-weapons-files-hidden-aea1e51d956b.mp3",
@@ -333,22 +333,22 @@
       "chars": 10265
     },
     "topic:gaze/microwave": {
-      "file": "audio/ava/topic-gaze-microwave-c673be218c3b.mp3",
-      "hash": "c673be218c3b6e93d0a8d8860032e6ce9f608062ff382eed912edc3480038638",
-      "bytes": 1220492,
-      "chars": 3796
+      "file": "audio/ava/topic-gaze-microwave-e182ff953fcf.mp3",
+      "hash": "e182ff953fcff4b91c29ad1913d93fd86d5a03808a25ea61ddee9dd526f2f349",
+      "bytes": 1319180,
+      "chars": 4029
     },
     "topic:neuroweapons/meta": {
-      "file": "audio/ava/topic-neuroweapons-meta-c5b4e8b72f9d.mp3",
-      "hash": "c5b4e8b72f9d4d2575879929ff9815061d9492462e3c4d6d9f6ed86e82c0c028",
-      "bytes": 3375788,
-      "chars": 10426
+      "file": "audio/ava/topic-neuroweapons-meta-0978656b8d6d.mp3",
+      "hash": "0978656b8d6dd0041c90c864021a8e251e034c2cf4f024511e56d49e678c8794",
+      "bytes": 3414764,
+      "chars": 10528
     },
     "topic:subaural/ultrasonic-hearing": {
-      "file": "audio/ava/topic-subaural-ultrasonic-hearing-8ba51de2f496.mp3",
-      "hash": "8ba51de2f496424ba387ec69d00175ba6a62e4ce85de9c68ee78acc0bd980984",
-      "bytes": 1340492,
-      "chars": 4453
+      "file": "audio/ava/topic-subaural-ultrasonic-hearing-456b443a213b.mp3",
+      "hash": "456b443a213bd177822f1bfb58c8a37bc298d39056c3418c6f69d04ce80d26f5",
+      "bytes": 1380812,
+      "chars": 4550
     },
     "site:transcript": {
       "file": "audio/ava/site-transcript-c3ae31f12fac.mp3",
@@ -357,16 +357,16 @@
       "chars": 25759
     },
     "topic:mind-control/mc-psyops": {
-      "file": "audio/ava/topic-mind-control-mc-psyops-df2595f4aca9.mp3",
-      "hash": "df2595f4aca986a49b689c72a8240942a7317fa34cd722c5ffbb71147712225a",
-      "bytes": 2267948,
-      "chars": 6924
+      "file": "audio/ava/topic-mind-control-mc-psyops-eb5f0142f9bd.mp3",
+      "hash": "eb5f0142f9bd5149472028f63f37a354a2260621c23593b63b683b5290b59503",
+      "bytes": 2300300,
+      "chars": 7010
     },
     "page:mind-control": {
-      "file": "audio/ava/page-mind-control-4a24489c8d97.mp3",
-      "hash": "4a24489c8d979e683f8df0d843f58523ddd7c09f4686f9020849db892aefb58d",
-      "bytes": 15440492,
-      "chars": 47143
+      "file": "audio/ava/page-mind-control-4816d8d7b6b6.mp3",
+      "hash": "4816d8d7b6b639072ba5ee15f3ad3ee3f999ffa18647f79657ffece84ff89579",
+      "bytes": 15754028,
+      "chars": 47887
     },
     "site:patents": {
       "file": "audio/ava/site-patents-a7cddffd9e18.mp3",
@@ -381,10 +381,10 @@
       "chars": 817
     },
     "site:start-here": {
-      "file": "audio/ava/site-start-here-1edf92c8a748.mp3",
-      "hash": "1edf92c8a748e7f8003c9f5f7c72bed98f44d7396ea155e9b10a53e553a7fd17",
-      "bytes": 409484,
-      "chars": 1355
+      "file": "audio/ava/site-start-here-dfe1f6b87481.mp3",
+      "hash": "dfe1f6b87481c4a5d997d96e19a5675770e37c991876b5944eab7a6ad27a3d64",
+      "bytes": 459212,
+      "chars": 1533
     },
     "site:foia": {
       "file": "audio/ava/site-foia-b8abe83c0817.mp3",
@@ -393,16 +393,16 @@
       "chars": 4804
     },
     "site:glossary": {
-      "file": "audio/ava/site-glossary-2d1553a1da1a.mp3",
-      "hash": "2d1553a1da1a16627190780732642110395f85035580b79b027f0880d4124235",
-      "bytes": 2170316,
-      "chars": 6917
+      "file": "audio/ava/site-glossary-44bf66c143f0.mp3",
+      "hash": "44bf66c143f0836e1a3a3cebc693b6827a94734ff85537983996ad4939c1ea61",
+      "bytes": 2745068,
+      "chars": 8683
     },
     "site:exploitation": {
-      "file": "audio/ava/site-exploitation-463ed076f2bd.mp3",
-      "hash": "463ed076f2bdbdadec95812a05d1ccef9f0609c39948c68e5cbde67b9f28521a",
-      "bytes": 1469612,
-      "chars": 4750
+      "file": "audio/ava/site-exploitation-10b453ec5d35.mp3",
+      "hash": "10b453ec5d3554e4aee8e57b0aad355204d020c98fc7e06561295f18ebbc7102",
+      "bytes": 4848524,
+      "chars": 15271
     },
     "site:timeline": {
       "file": "audio/ava/site-timeline-bc49d126b092.mp3",
@@ -415,6 +415,18 @@
       "hash": "375407fdbe41a3d9aa1b862ec1a3ec0dae923d6f5d185f53470902888d3a0939",
       "bytes": 1706924,
       "chars": 5477
+    },
+    "page:symptoms": {
+      "file": "audio/ava/page-symptoms-d217d51af498.mp3",
+      "hash": "d217d51af498acd6f4a6ecb176fa7d8543f8060930031744581bce66e40911e4",
+      "bytes": 1070348,
+      "chars": 3371
+    },
+    "site:sacrifice": {
+      "file": "audio/ava/site-sacrifice-772a279ab7c0.mp3",
+      "hash": "772a279ab7c024472bb8ad9fb16a806bbae7627365f9494c3c105357b6f0cb33",
+      "bytes": 1874636,
+      "chars": 5974
     }
   }
 }
