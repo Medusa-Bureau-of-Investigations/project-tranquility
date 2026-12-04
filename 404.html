@@ -7,12 +7,29 @@
       name="viewport"
       content="width=device-width, initial-scale=1.0, maximum-scale=1" />
     <title>Medusa • Guardian of Myths</title>
+    <meta name="theme-color" content="#22c55e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Medusa" />
+    <link rel="manifest" href="/medusa-guardian/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/medusa-guardian/icons/icon-192.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/medusa-guardian/icons/icon-192.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Exo+2:wght@500;600;700&family=Creepster&family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-    <script type="module" crossorigin src="/medusa-guardian/assets/index-DN16swr2.js"></script>
-    <link rel="stylesheet" crossorigin href="/medusa-guardian/assets/index-DFabgoXF.css">
+    <script>
+      (function () {
+        try {
+          var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+          var v = localStorage.getItem("mg-hologram-v2");
+          var on = !reduce && v !== "0";
+          document.documentElement.setAttribute("data-mg-holo", on ? "on" : "off");
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/medusa-guardian/assets/index-DiW0TYkp.js"></script>
+    <link rel="stylesheet" crossorigin href="/medusa-guardian/assets/index-CjxULITM.css">
   </head>
 
   <body>
