@@ -1,5 +1,5 @@
 /* Medusa Guardian — offline cache for the static site. */
-const CACHE = "mg-shell-v12";
+const CACHE = "mg-shell-v13";
 const BASE = self.location.pathname.replace(/sw\.js$/, "");
 
 self.addEventListener("install", (event) => {
@@ -46,11 +46,17 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // Never cache audio or Range responses: a partial 206 stored as a full file plays as static.
+  const audio = req.destination === "audio" || /\.(mp3|wav|ogg|m4a|aac)(\?|$)/i.test(url.pathname);
+  if (audio || req.headers.get("range")) {
+    event.respondWith(fetch(req, { cache: "no-store" }));
+    return;
+  }
   event.respondWith((async () => {
     const html = isHtmlRequest(req, url);
     try {
       const fresh = await fetch(req, html ? { cache: "no-store" } : undefined);
-      if (fresh.ok) {
+      if (fresh.ok && fresh.status === 200 && !fresh.headers.get("content-range")) {
         const copy = fresh.clone();
         caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => undefined);
       }
