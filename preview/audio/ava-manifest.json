@@ -3,10 +3,10 @@
   "rate": "-6%",
   "clips": {
     "hub": {
-      "file": "audio/ava/hub-0b64d00459e8.mp3",
-      "hash": "0b64d00459e8b81b7f9c3f869a7a5e5a97f9b6e6b94feec53d27fd19fe79be9e",
-      "bytes": 76556,
-      "chars": 242
+      "file": "audio/ava/hub-6ade0a4e51b0.mp3",
+      "hash": "6ade0a4e51b0a5f3ce268ce676503224de463852dc1bf888ec7a99b5f3a74f34",
+      "bytes": 118892,
+      "chars": 393
     },
     "page:brain": {
       "file": "audio/ava/page-brain-1df950cd2b5d.mp3",
@@ -417,10 +417,10 @@
       "chars": 5477
     },
     "page:symptoms": {
-      "file": "audio/ava/page-symptoms-208bb2aed280.mp3",
-      "hash": "208bb2aed280389c178ec935ccc853b4e618ca0a18b8a8ca4a73d98ee7cc11f8",
-      "bytes": 1878476,
-      "chars": 5845
+      "file": "audio/ava/page-symptoms-baba3973cbe9.mp3",
+      "hash": "baba3973cbe9dff231206b630b16725cb9ade3fdec4cfa599f7844f9bef0aff1",
+      "bytes": 1892012,
+      "chars": 5885
     },
     "site:sacrifice": {
       "file": "audio/ava/site-sacrifice-772a279ab7c0.mp3",
