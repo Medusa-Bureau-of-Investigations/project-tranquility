@@ -99,10 +99,10 @@
       "chars": 2609
     },
     "site:privacy": {
-      "file": "audio/ava/site-privacy-d5a72e8c25a6.mp3",
-      "hash": "d5a72e8c25a6f7873f84365ef483dae6be95c0f1099bff6839cac89b85d24290",
-      "bytes": 662444,
-      "chars": 2303
+      "file": "audio/ava/site-privacy-1a624d4ad913.mp3",
+      "hash": "1a624d4ad91389e3d84326ddce64f8280c12b922ceed2dea3498d6f3c88e0649",
+      "bytes": 698060,
+      "chars": 2453
     },
     "site:whats-new": {
       "file": "audio/ava/site-whats-new-227dcc6644c9.mp3",
@@ -367,6 +367,54 @@
       "hash": "4a24489c8d979e683f8df0d843f58523ddd7c09f4686f9020849db892aefb58d",
       "bytes": 15440492,
       "chars": 47143
+    },
+    "site:patents": {
+      "file": "audio/ava/site-patents-a7cddffd9e18.mp3",
+      "hash": "a7cddffd9e18715555c6599230b3860c4cd55bd3f2eae73593adb29bb0d57042",
+      "bytes": 200492,
+      "chars": 616
+    },
+    "site:incident-log": {
+      "file": "audio/ava/site-incident-log-9f9d1006c95f.mp3",
+      "hash": "9f9d1006c95fb1679f3a1b49d5cacdb1a910b6da0ed19b78acdcd001b36218c1",
+      "bytes": 244268,
+      "chars": 817
+    },
+    "site:start-here": {
+      "file": "audio/ava/site-start-here-1edf92c8a748.mp3",
+      "hash": "1edf92c8a748e7f8003c9f5f7c72bed98f44d7396ea155e9b10a53e553a7fd17",
+      "bytes": 409484,
+      "chars": 1355
+    },
+    "site:foia": {
+      "file": "audio/ava/site-foia-b8abe83c0817.mp3",
+      "hash": "b8abe83c081719ebf15295b323b6a2b507cef7ba71522ce261c3e142712cf9c8",
+      "bytes": 1406732,
+      "chars": 4804
+    },
+    "site:glossary": {
+      "file": "audio/ava/site-glossary-2d1553a1da1a.mp3",
+      "hash": "2d1553a1da1a16627190780732642110395f85035580b79b027f0880d4124235",
+      "bytes": 2170316,
+      "chars": 6917
+    },
+    "site:exploitation": {
+      "file": "audio/ava/site-exploitation-463ed076f2bd.mp3",
+      "hash": "463ed076f2bdbdadec95812a05d1ccef9f0609c39948c68e5cbde67b9f28521a",
+      "bytes": 1469612,
+      "chars": 4750
+    },
+    "site:timeline": {
+      "file": "audio/ava/site-timeline-bc49d126b092.mp3",
+      "hash": "bc49d126b092f8c0d26ac34874236dff622ed01f6111def3038301a282f26b41",
+      "bytes": 3331532,
+      "chars": 9394
+    },
+    "site:nanotech": {
+      "file": "audio/ava/site-nanotech-375407fdbe41.mp3",
+      "hash": "375407fdbe41a3d9aa1b862ec1a3ec0dae923d6f5d185f53470902888d3a0939",
+      "bytes": 1706924,
+      "chars": 5477
     }
   }
 }
