@@ -375,10 +375,10 @@
       "chars": 616
     },
     "site:incident-log": {
-      "file": "audio/ava/site-incident-log-9f9d1006c95f.mp3",
-      "hash": "9f9d1006c95fb1679f3a1b49d5cacdb1a910b6da0ed19b78acdcd001b36218c1",
-      "bytes": 244268,
-      "chars": 817
+      "file": "audio/ava/site-incident-log-877ded414905.mp3",
+      "hash": "877ded414905c6eb17791cfb0cb0d1fb725af255734041d811638666457fc4b1",
+      "bytes": 284972,
+      "chars": 971
     },
     "site:start-here": {
       "file": "audio/ava/site-start-here-dfe1f6b87481.mp3",
@@ -417,10 +417,10 @@
       "chars": 5477
     },
     "page:symptoms": {
-      "file": "audio/ava/page-symptoms-dc9ae9ce2b83.mp3",
-      "hash": "dc9ae9ce2b835b3bc724d3bbf128ec9ec6e71f8558107f469f0f38ff2661a27d",
-      "bytes": 4125452,
-      "chars": 12878
+      "file": "audio/ava/page-symptoms-96198d2bd4b6.mp3",
+      "hash": "96198d2bd4b6f989fdc89ae0e93f5bddf7e2ba4a4bb3995f40ee3c14bcf61666",
+      "bytes": 4376396,
+      "chars": 13704
     },
     "site:sacrifice": {
       "file": "audio/ava/site-sacrifice-772a279ab7c0.mp3",
@@ -435,10 +435,10 @@
       "chars": 1057
     },
     "site:case-files": {
-      "file": "audio/ava/site-case-files-28cbe57b9ea7.mp3",
-      "hash": "28cbe57b9ea71152d61d6648b1b5206845965e061dafe65a8a64b0d62dc7ac18",
-      "bytes": 3359660,
-      "chars": 10653
+      "file": "audio/ava/site-case-files-84a435ca1ead.mp3",
+      "hash": "84a435ca1ead0ee89b0977c8999ff774108c7f040500b8cd0432fb9e1b9979c1",
+      "bytes": 3618092,
+      "chars": 11617
     },
     "site:all-pages": {
       "file": "audio/ava/site-all-pages-87b22ca4f07e.mp3",
@@ -453,16 +453,16 @@
       "chars": 1859
     },
     "site:methodology": {
-      "file": "audio/ava/site-methodology-9c2064751d54.mp3",
-      "hash": "9c2064751d541eb2d2b6f92c87e90426d7b966b6491069c2cb9c0fe32b5b76ec",
-      "bytes": 867404,
-      "chars": 2964
+      "file": "audio/ava/site-methodology-1b96685554a0.mp3",
+      "hash": "1b96685554a0482d2e726f080a2d41987ca692cfa6997137c78355bad516f41f",
+      "bytes": 969260,
+      "chars": 3375
     },
     "site:speculation": {
-      "file": "audio/ava/site-speculation-01b65f4067c5.mp3",
-      "hash": "01b65f4067c5f24aa89ac2d4e0a92fb78e9bf556f19a4a1be8a20e6c3cf7df0a",
-      "bytes": 1181516,
-      "chars": 4187
+      "file": "audio/ava/site-speculation-e13784f426c1.mp3",
+      "hash": "e13784f426c1fcd82f2a3c95fe986bacc14a2b6ead29c01407aa5cd49288d745",
+      "bytes": 1261196,
+      "chars": 4460
     },
     "site:cosmic": {
       "file": "audio/ava/site-cosmic-1aa395ccaaeb.mp3",
@@ -471,16 +471,16 @@
       "chars": 666
     },
     "site:ions": {
-      "file": "audio/ava/site-ions-c72ecd9ed512.mp3",
-      "hash": "c72ecd9ed5129a31c45f3c1756ad6ad9ab3e9bd356f4d17792bd023182037718",
-      "bytes": 90860,
-      "chars": 274
+      "file": "audio/ava/site-ions-b793835ee4b2.mp3",
+      "hash": "b793835ee4b2c8edba488bcb190a406bba703053ce0bd616774b1df0b3d74e8e",
+      "bytes": 146636,
+      "chars": 455
     },
     "site:devices": {
-      "file": "audio/ava/site-devices-b32a3bfd3dea.mp3",
-      "hash": "b32a3bfd3deaf631923a24d17a409f5725a2ca20d6f6b3c55b6efc566b6baa28",
-      "bytes": 1253996,
-      "chars": 4215
+      "file": "audio/ava/site-devices-61915515b13e.mp3",
+      "hash": "61915515b13eb044ddc331636e83a765646a928053dea053bc65b3e47649c7e8",
+      "bytes": 1495916,
+      "chars": 4960
     },
     "site:documented-abuses": {
       "file": "audio/ava/site-documented-abuses-d5aafd70346e.mp3",
