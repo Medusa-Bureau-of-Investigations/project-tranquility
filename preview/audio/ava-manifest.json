@@ -33,10 +33,10 @@
       "chars": 8254
     },
     "page:gaze": {
-      "file": "audio/ava/page-gaze-de01193514c3.mp3",
-      "hash": "de01193514c384546fbd93fc9210b1dcad0d64683f20f2ba2973406d2731f6ea",
-      "bytes": 3945452,
-      "chars": 12147
+      "file": "audio/ava/page-gaze-d9e3c5ea3858.mp3",
+      "hash": "d9e3c5ea38589c6067f5d4502ba4c026fbc0f444d7448744aa0853caa3b3d5f6",
+      "bytes": 4018796,
+      "chars": 12335
     },
     "page:brain-lab": {
       "file": "audio/ava/page-brain-lab-bcb6f2c9041c.mp3",
@@ -105,10 +105,10 @@
       "chars": 2453
     },
     "site:whats-new": {
-      "file": "audio/ava/site-whats-new-d62ad354d9b4.mp3",
-      "hash": "d62ad354d9b47e453c74747b8b4eeeb33c4212425a8ca3d1ff4ad973725b7332",
-      "bytes": 3283724,
-      "chars": 10812
+      "file": "audio/ava/site-whats-new-3acd488fd9e0.mp3",
+      "hash": "3acd488fd9e0f1cb6571c191bf6c7c933706403367fdcb728f3b97cfcc769de2",
+      "bytes": 3219500,
+      "chars": 10608
     },
     "page:classified": {
       "file": "audio/ava/page-classified-1d5f5d2e0115.mp3",
@@ -387,10 +387,10 @@
       "chars": 1533
     },
     "site:foia": {
-      "file": "audio/ava/site-foia-b8abe83c0817.mp3",
-      "hash": "b8abe83c081719ebf15295b323b6a2b507cef7ba71522ce261c3e142712cf9c8",
-      "bytes": 1406732,
-      "chars": 4804
+      "file": "audio/ava/site-foia-0f65fb75d0d7.mp3",
+      "hash": "0f65fb75d0d70a22dbb3b7df8e7f4077ba54dd8b30cc6e3cd8a0ceab66057468",
+      "bytes": 2272652,
+      "chars": 7556
     },
     "site:glossary": {
       "file": "audio/ava/site-glossary-44bf66c143f0.mp3",
@@ -405,10 +405,10 @@
       "chars": 15271
     },
     "site:timeline": {
-      "file": "audio/ava/site-timeline-bc49d126b092.mp3",
-      "hash": "bc49d126b092f8c0d26ac34874236dff622ed01f6111def3038301a282f26b41",
-      "bytes": 3331532,
-      "chars": 9394
+      "file": "audio/ava/site-timeline-c29d64df3f0f.mp3",
+      "hash": "c29d64df3f0f49b7b717572e90bb91d501e4e7a5c57a79154573122763c27f46",
+      "bytes": 4124108,
+      "chars": 11796
     },
     "site:nanotech": {
       "file": "audio/ava/site-nanotech-375407fdbe41.mp3",
@@ -435,22 +435,64 @@
       "chars": 1057
     },
     "site:case-files": {
-      "file": "audio/ava/site-case-files-386e93668c4b.mp3",
-      "hash": "386e93668c4bdd076f656e93309f9fc99e5a2c4ad2039ce9eba3a04b942aa9ab",
-      "bytes": 1709324,
-      "chars": 5255
+      "file": "audio/ava/site-case-files-28cbe57b9ea7.mp3",
+      "hash": "28cbe57b9ea71152d61d6648b1b5206845965e061dafe65a8a64b0d62dc7ac18",
+      "bytes": 3359660,
+      "chars": 10653
     },
     "site:all-pages": {
-      "file": "audio/ava/site-all-pages-e66850bb20a7.mp3",
-      "hash": "e66850bb20a70776029885978172267918e1bfa5cab4f1a202606c803edb578a",
-      "bytes": 222860,
-      "chars": 699
+      "file": "audio/ava/site-all-pages-87b22ca4f07e.mp3",
+      "hash": "87b22ca4f07e9b282c01d1e4eb987e899eba13bf118811754fd45580ce4acec2",
+      "bytes": 385004,
+      "chars": 1007
     },
     "site:measure": {
       "file": "audio/ava/site-measure-c87e2294dfcf.mp3",
       "hash": "c87e2294dfcf83af52b8a183eca8c87e2dbb2337d00cc023224de97a5c8c2767",
       "bytes": 591308,
       "chars": 1859
+    },
+    "site:methodology": {
+      "file": "audio/ava/site-methodology-9c2064751d54.mp3",
+      "hash": "9c2064751d541eb2d2b6f92c87e90426d7b966b6491069c2cb9c0fe32b5b76ec",
+      "bytes": 867404,
+      "chars": 2964
+    },
+    "site:speculation": {
+      "file": "audio/ava/site-speculation-01b65f4067c5.mp3",
+      "hash": "01b65f4067c5f24aa89ac2d4e0a92fb78e9bf556f19a4a1be8a20e6c3cf7df0a",
+      "bytes": 1181516,
+      "chars": 4187
+    },
+    "site:cosmic": {
+      "file": "audio/ava/site-cosmic-1aa395ccaaeb.mp3",
+      "hash": "1aa395ccaaeb89b64dc80c2b10873c44fdc0624c195a2e4919a7e829574d5f66",
+      "bytes": 205772,
+      "chars": 666
+    },
+    "site:ions": {
+      "file": "audio/ava/site-ions-c72ecd9ed512.mp3",
+      "hash": "c72ecd9ed5129a31c45f3c1756ad6ad9ab3e9bd356f4d17792bd023182037718",
+      "bytes": 90860,
+      "chars": 274
+    },
+    "site:devices": {
+      "file": "audio/ava/site-devices-b32a3bfd3dea.mp3",
+      "hash": "b32a3bfd3deaf631923a24d17a409f5725a2ca20d6f6b3c55b6efc566b6baa28",
+      "bytes": 1253996,
+      "chars": 4215
+    },
+    "site:documented-abuses": {
+      "file": "audio/ava/site-documented-abuses-d5aafd70346e.mp3",
+      "hash": "d5aafd70346e3c21a49c3e7571e3a84b87689159833687d806443f6bd1b6e5e8",
+      "bytes": 867884,
+      "chars": 2559
+    },
+    "site:matches": {
+      "file": "audio/ava/site-matches-c4325a7cfa73.mp3",
+      "hash": "c4325a7cfa73474bad1b25c0694a12abd2518253c061cdafddf99867a1af48bc",
+      "bytes": 5740748,
+      "chars": 20377
     }
   }
 }
