@@ -555,10 +555,10 @@
       "chars": 177
     },
     "sec:hub/what-this-site-is": {
-      "file": "audio/ava/sec-hub-what-this-site-is-9fbb37aa962b.mp3",
-      "hash": "9fbb37aa962b4fd9908e0a4f33840e7d13ee027778922a91b76d838cf5b7ece2",
-      "bytes": 365324,
-      "chars": 1195
+      "file": "audio/ava/sec-hub-what-this-site-is-016d0357425a.mp3",
+      "hash": "016d0357425a93860716f913fc1da0c25c9354bc6ad2af2f6e17ad5b4a6bee23",
+      "bytes": 417260,
+      "chars": 1352
     },
     "sec:p:stentrode/implantation-procedure": {
       "file": "audio/ava/sec-p-stentrode-implantation-procedure-c44ed66462c4.mp3",
@@ -807,10 +807,10 @@
       "chars": 253
     },
     "sec:p:arsenal/brain-initiative": {
-      "file": "audio/ava/sec-p-arsenal-brain-initiative-6a45e60b6367.mp3",
-      "hash": "6a45e60b6367bc8c6eacdf95f5e269e7cf1715aec45575fd0bc1ac088bc66669",
-      "bytes": 76844,
-      "chars": 240
+      "file": "audio/ava/sec-p-arsenal-brain-initiative-f6ce865e45c6.mp3",
+      "hash": "f6ce865e45c6c61f4d717c181a76aaab28aa333b17390a711819cc965cbb49e4",
+      "bytes": 78668,
+      "chars": 243
     },
     "sec:p:weapons-files/where-each-file-is": {
       "file": "audio/ava/sec-p-weapons-files-where-each-file-is-26d32cb58b30.mp3",
@@ -819,10 +819,10 @@
       "chars": 5763
     },
     "sec:p:protection/silver-lined-protective-clothing": {
-      "file": "audio/ava/sec-p-protection-silver-lined-protective-clothing-36696c23829d.mp3",
-      "hash": "36696c23829d0b5e5fc0ef05502f388ce779ca4ef633fe72e9fc367b4cf7db06",
-      "bytes": 177740,
-      "chars": 643
+      "file": "audio/ava/sec-p-protection-silver-lined-protective-clothing-6e5fcd262e8a.mp3",
+      "hash": "6e5fcd262e8aec14070e3c7352bbb39ef44526d2c568b8b6ef0102a75a6fa55f",
+      "bytes": 218732,
+      "chars": 790
     },
     "sec:p:protection/comprehensive-protection-strategy": {
       "file": "audio/ava/sec-p-protection-comprehensive-protection-strategy-5a10e46319e0.mp3",
@@ -861,10 +861,10 @@
       "chars": 155
     },
     "sec:p:sym-head/headaches": {
-      "file": "audio/ava/sec-p-sym-head-headaches-a6302681ad9a.mp3",
-      "hash": "a6302681ad9a82d8f9e18b1def92bbf608a76ad9e304808cf9397eb978fa6979",
-      "bytes": 33452,
-      "chars": 107
+      "file": "audio/ava/sec-p-sym-head-headaches-6775f46a3385.mp3",
+      "hash": "6775f46a338517164152fcf3d7dd2bdbbad12503f7135ff41261aa63a3e6d5b0",
+      "bytes": 127340,
+      "chars": 451
     },
     "sec:p:sym-head/tinnitus-ringing-in-the-ears": {
       "file": "audio/ava/sec-p-sym-head-tinnitus-ringing-in-the-ears-27fc4d973cee.mp3",
@@ -1317,10 +1317,10 @@
       "chars": 257
     },
     "sec:site-documented-abuses/nxivm": {
-      "file": "audio/ava/sec-site-documented-abuses-nxivm-0ad31ffa5ca2.mp3",
-      "hash": "0ad31ffa5ca27da879af773bc73589a1c194a52217f078ff7dfb222bfdb983d1",
-      "bytes": 23276,
-      "chars": 69
+      "file": "audio/ava/sec-site-documented-abuses-nxivm-0e25f35a65d7.mp3",
+      "hash": "0e25f35a65d7f08fc8b5a8b5a74cab2eeb2924428f608e0be815982bc44e50bb",
+      "bytes": 71948,
+      "chars": 211
     },
     "sec:site-documented-abuses/jeffrey-epstein-and-ghislaine-maxwell": {
       "file": "audio/ava/sec-site-documented-abuses-jeffrey-epstein-and-ghislaine-maxwell-58b44ddfb4f5.mp3",
@@ -1339,6 +1339,36 @@
       "hash": "0dd48c5a90303ab15b2af2486ee87a0f1ade15908e8ef089d83ec61d2b8755aa",
       "bytes": 95756,
       "chars": 274
+    },
+    "sec:site-cia-claimed-symptoms/ic-experts-panel-on-anomalous-health-incidents-odni-and-cia-": {
+      "file": "audio/ava/sec-site-cia-claimed-symptoms-ic-experts-panel-on-anomalous-health-incidents-odni-and-cia-d4a37685659e.mp3",
+      "hash": "d4a37685659eb0df65e28578c5e8004a51fae677790f0ba212ee59f6ee451aa2",
+      "bytes": 246092,
+      "chars": 892
+    },
+    "sec:site-cia-claimed-symptoms/cia-interim-assessment-january-2022": {
+      "file": "audio/ava/sec-site-cia-claimed-symptoms-cia-interim-assessment-january-2022-186de6d1766a.mp3",
+      "hash": "186de6d1766ada75d5f93a16ce7b5b97f96c5f091f04d3f7c3d9d2ed29693b18",
+      "bytes": 131084,
+      "chars": 453
+    },
+    "sec:site-cia-claimed-symptoms/odni-assessment-march-2023": {
+      "file": "audio/ava/sec-site-cia-claimed-symptoms-odni-assessment-march-2023-14d33346675d.mp3",
+      "hash": "14d33346675d05dd490b91a24ef48781816b56e28beba1093d63b3fcdff72c48",
+      "bytes": 102956,
+      "chars": 345
+    },
+    "sec:site-cia-claimed-symptoms/national-academies-report-december-2020": {
+      "file": "audio/ava/sec-site-cia-claimed-symptoms-national-academies-report-december-2020-658a6c372b6a.mp3",
+      "hash": "658a6c372b6a8dfe6c6848ce87c418d461f87e738e56bb590c9151d23aa86f64",
+      "bytes": 78380,
+      "chars": 285
+    },
+    "obs:headache": {
+      "file": "audio/ava/obs-headache-f3444eae25d6.mp3",
+      "hash": "f3444eae25d61a3d5b849285b5fa1553641524961195e7d9bab909b55d65ffa1",
+      "bytes": 78860,
+      "chars": 286
     }
   }
 }
