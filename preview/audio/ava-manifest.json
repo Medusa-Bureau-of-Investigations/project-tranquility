@@ -21,16 +21,16 @@
       "chars": 1819
     },
     "page:schumann": {
-      "file": "audio/ava/page-schumann-1b89375c8e09.mp3",
-      "hash": "1b89375c8e095879ec25e72341d03be3af88a10df0675ecf5b9a254a71272427",
-      "bytes": 607340,
-      "chars": 2029
+      "file": "audio/ava/page-schumann-64e69a72c946.mp3",
+      "hash": "64e69a72c9463e8f9ae1bb7d83370f1f931e45965bc75a4db59852bd5d2a13d1",
+      "bytes": 609260,
+      "chars": 2033
     },
     "page:stentrode": {
-      "file": "audio/ava/page-stentrode-e0035bdd1057.mp3",
-      "hash": "e0035bdd10579c8142e59df174eaa511d3396169d405fa4bef5ebd20ca3e90dd",
-      "bytes": 2307404,
-      "chars": 8254
+      "file": "audio/ava/page-stentrode-922a1dd8dd95.mp3",
+      "hash": "922a1dd8dd957960ea78e261f4ffbb5dd445f8a16ca6cefc8f1384dcb51f2ab8",
+      "bytes": 2307500,
+      "chars": 8241
     },
     "page:gaze": {
       "file": "audio/ava/page-gaze-d9e3c5ea3858.mp3",
@@ -39,46 +39,46 @@
       "chars": 12335
     },
     "page:brain-lab": {
-      "file": "audio/ava/page-brain-lab-bcb6f2c9041c.mp3",
-      "hash": "bcb6f2c9041c671cb7c43b56bdabc73c9116ae5952603ce711b7d0bcb4102f75",
-      "bytes": 1620524,
-      "chars": 5416
+      "file": "audio/ava/page-brain-lab-0bf550d26d93.mp3",
+      "hash": "0bf550d26d93776a077a1990dcfbe44020380a8ad523e7f77329375ebd1253ad",
+      "bytes": 1725740,
+      "chars": 5782
     },
     "page:6g": {
-      "file": "audio/ava/page-6g-7b401843777c.mp3",
-      "hash": "7b401843777c8827715e6bf45e3a2b3003d291a1ddcc9b3e8614c4423573f2f5",
-      "bytes": 445964,
-      "chars": 1492
+      "file": "audio/ava/page-6g-82286a94fe4c.mp3",
+      "hash": "82286a94fe4c173b8f9802bdcd0755484161f6c2e5aefcee3b2b746866d77a94",
+      "bytes": 446156,
+      "chars": 1493
     },
     "page:5g-warning": {
-      "file": "audio/ava/page-5g-warning-a1e456f9527b.mp3",
-      "hash": "a1e456f9527b791ee2e127ebe68c15d8078d3e43d983cb8f417c9bff68fa3063",
-      "bytes": 886124,
-      "chars": 2644
+      "file": "audio/ava/page-5g-warning-2d78a9e180cb.mp3",
+      "hash": "2d78a9e180cb141801b2aa579e938e2dc8b411ae4fee19265ec441c371dab902",
+      "bytes": 890828,
+      "chars": 2652
     },
     "page:neuroweapons": {
-      "file": "audio/ava/page-neuroweapons-c9c2a4f2cf63.mp3",
-      "hash": "c9c2a4f2cf635637842a56cddd7642927fe7f55a127f4dd79509e3383d1e8d2d",
-      "bytes": 6334412,
-      "chars": 19818
+      "file": "audio/ava/page-neuroweapons-0e6948500b93.mp3",
+      "hash": "0e6948500b938cd7b71f87562a04a0152d61ff39d2b7137933b665c1e74712b2",
+      "bytes": 6368396,
+      "chars": 19850
     },
     "page:dangers": {
-      "file": "audio/ava/page-dangers-adfad2e25e5e.mp3",
-      "hash": "adfad2e25e5e2d8ac5b91a2b8a0844acf7c3003be31115d4b51ac26d2b370b66",
-      "bytes": 1414316,
-      "chars": 4567
+      "file": "audio/ava/page-dangers-eef7ef08b773.mp3",
+      "hash": "eef7ef08b773d21935ee3923a255fbf824909971df2d8ae92b5cb09728ad77f7",
+      "bytes": 1416428,
+      "chars": 4570
     },
     "page:5gw": {
-      "file": "audio/ava/page-5gw-e19f17579c20.mp3",
-      "hash": "e19f17579c206ab2d1efe0d38d0df0597bca65839c3ff581e1b50c7dd2f5b4d6",
-      "bytes": 699500,
-      "chars": 2330
+      "file": "audio/ava/page-5gw-7673ca660cd6.mp3",
+      "hash": "7673ca660cd69a6a50707b3d579229ceeb927e3a1e5c38de4435c970cd9cba3f",
+      "bytes": 700364,
+      "chars": 2331
     },
     "page:arsenal": {
-      "file": "audio/ava/page-arsenal-8448474d6ea0.mp3",
-      "hash": "8448474d6ea0171fe8a4dd9ff3f0e5fdd2c3abafdbbb32ab960e60f85c737bad",
-      "bytes": 1347500,
-      "chars": 4250
+      "file": "audio/ava/page-arsenal-8beab8301107.mp3",
+      "hash": "8beab83011075c359ef06dc5f880a14bd1c8ded540fe62fe5274bc71593e2744",
+      "bytes": 1363148,
+      "chars": 4257
     },
     "page:subaural": {
       "file": "audio/ava/page-subaural-12a7659b105b.mp3",
@@ -87,10 +87,10 @@
       "chars": 47108
     },
     "page:protection": {
-      "file": "audio/ava/page-protection-1e79ef7bae78.mp3",
-      "hash": "1e79ef7bae7853cea350d3cc561400f1926c57a6de2710a91bee02011d966858",
-      "bytes": 3855404,
-      "chars": 13084
+      "file": "audio/ava/page-protection-71cef646a466.mp3",
+      "hash": "71cef646a4661123e74da8d218084546048f604193ec972dd724562fd3172647",
+      "bytes": 3998924,
+      "chars": 13584
     },
     "page:on-the-record": {
       "file": "audio/ava/page-on-the-record-c6d246678963.mp3",
@@ -105,10 +105,10 @@
       "chars": 2473
     },
     "site:whats-new": {
-      "file": "audio/ava/site-whats-new-f4b0d60f86fa.mp3",
-      "hash": "f4b0d60f86fa7b65fc64db5168591164350d9b3d2749f8149f397d4bd8e82138",
-      "bytes": 4209644,
-      "chars": 18419
+      "file": "audio/ava/site-whats-new-86f4366fab3c.mp3",
+      "hash": "86f4366fab3ccefcf06afb3a0ba372818ee57b9d44738a1cf6614d4fa2fc39a1",
+      "bytes": 5735948,
+      "chars": 19198
     },
     "page:classified": {
       "file": "audio/ava/page-classified-1d5f5d2e0115.mp3",
@@ -441,10 +441,10 @@
       "chars": 11617
     },
     "site:all-pages": {
-      "file": "audio/ava/site-all-pages-87b22ca4f07e.mp3",
-      "hash": "87b22ca4f07e9b282c01d1e4eb987e899eba13bf118811754fd45580ce4acec2",
-      "bytes": 385004,
-      "chars": 1007
+      "file": "audio/ava/site-all-pages-9c0315ef6ea0.mp3",
+      "hash": "9c0315ef6ea095b820ce77e17be285f3beb96bac5c0e74e5677db06f06f1f228",
+      "bytes": 481196,
+      "chars": 1288
     },
     "site:measure": {
       "file": "audio/ava/site-measure-8298afd3d24f.mp3",
@@ -477,16 +477,16 @@
       "chars": 455
     },
     "site:devices": {
-      "file": "audio/ava/site-devices-61915515b13e.mp3",
-      "hash": "61915515b13eb044ddc331636e83a765646a928053dea053bc65b3e47649c7e8",
-      "bytes": 1495916,
-      "chars": 4960
+      "file": "audio/ava/site-devices-ab8186343d6e.mp3",
+      "hash": "ab8186343d6e7c084435869929c628ff4ffeadd3268f0913c6efdeafdb3143b0",
+      "bytes": 2315756,
+      "chars": 7840
     },
     "site:documented-abuses": {
-      "file": "audio/ava/site-documented-abuses-d5aafd70346e.mp3",
-      "hash": "d5aafd70346e3c21a49c3e7571e3a84b87689159833687d806443f6bd1b6e5e8",
-      "bytes": 867884,
-      "chars": 2559
+      "file": "audio/ava/site-documented-abuses-3016221e689a.mp3",
+      "hash": "3016221e689a1b52b94763d96c3074a4c0eead381a048db37fbeaa8fba3e071d",
+      "bytes": 916556,
+      "chars": 2701
     },
     "site:matches": {
       "file": "audio/ava/site-matches-c4325a7cfa73.mp3",
@@ -1369,6 +1369,204 @@
       "hash": "f3444eae25d61a3d5b849285b5fa1553641524961195e7d9bab909b55d65ffa1",
       "bytes": 78860,
       "chars": 286
+    },
+    "site:we-do-not-consent": {
+      "file": "audio/ava/site-we-do-not-consent-e95c68501aad.mp3",
+      "hash": "e95c68501aad0f40bbfb0807ef31eb396b6b6265e8ddb78c2a44332334ba2d5b",
+      "bytes": 315116,
+      "chars": 1175
+    },
+    "site:cia-claimed-symptoms": {
+      "file": "audio/ava/site-cia-claimed-symptoms-a2aa6384c813.mp3",
+      "hash": "a2aa6384c81312e5217469bef11008e7cb326fdc7e16b55b67fc060899bd3454",
+      "bytes": 663788,
+      "chars": 2350
+    },
+    "site:contact-officials": {
+      "file": "audio/ava/site-contact-officials-ff09d4387b5f.mp3",
+      "hash": "ff09d4387b5f023c35e4557586dbc977800f1f7cc712cf0623a2381337a1e175",
+      "bytes": 918284,
+      "chars": 3247
+    },
+    "site:donate": {
+      "file": "audio/ava/site-donate-f6092b34b0f9.mp3",
+      "hash": "f6092b34b0f951839d00f0db2d32ff08c15eb0d674b027fd5adfb33f22b6b5ca",
+      "bytes": 284972,
+      "chars": 1050
+    },
+    "site:voice-of-the-people": {
+      "file": "audio/ava/site-voice-of-the-people-48bfb75aaeaa.mp3",
+      "hash": "48bfb75aaeaad36a9af2646784b7b1eb630f045a5270b7e6b07d208325b0935a",
+      "bytes": 552620,
+      "chars": 1939
+    },
+    "site:shock-treatment": {
+      "file": "audio/ava/site-shock-treatment-e1471aa237bf.mp3",
+      "hash": "e1471aa237bfaeb504883873488c02260bd345df6f5c3d5472ae57e51d051ee5",
+      "bytes": 1186796,
+      "chars": 4250
+    },
+    "site:research-desk": {
+      "file": "audio/ava/site-research-desk-7030ccfc8efd.mp3",
+      "hash": "7030ccfc8efd50452c1984f6394fa33c37ae43fe510938c369a603bb59ef386b",
+      "bytes": 242540,
+      "chars": 829
+    },
+    "site:cia-hollywood": {
+      "file": "audio/ava/site-cia-hollywood-05add0843639.mp3",
+      "hash": "05add08436390719adfd4b29fbe56304a6edbb88d441446c41a898ed6792f25d",
+      "bytes": 1188716,
+      "chars": 3980
+    },
+    "sec:site-contact-officials/communications-security-establishment-cse": {
+      "file": "audio/ava/sec-site-contact-officials-communications-security-establishment-cse-81011a8f131b.mp3",
+      "hash": "81011a8f131bf3c0fec301400cfa13f00b2b55d3ab0d37949674eaf51bc6734b",
+      "bytes": 48428,
+      "chars": 164
+    },
+    "sec:site-contact-officials/prime-minister-of-canada": {
+      "file": "audio/ava/sec-site-contact-officials-prime-minister-of-canada-fd219961c4ba.mp3",
+      "hash": "fd219961c4ba68db63d7b265793a404e4cfb18759e3818ab186b4ee69681e327",
+      "bytes": 93548,
+      "chars": 318
+    },
+    "sec:site-contact-officials/national-security-and-intelligence-review-agency-nsira-compl": {
+      "file": "audio/ava/sec-site-contact-officials-national-security-and-intelligence-review-agency-nsira-compl-18e650b988af.mp3",
+      "hash": "18e650b988afcbfc123e8b9c2baa9fdbcf90818cd630f594df509e89b0c64bd5",
+      "bytes": 71948,
+      "chars": 259
+    },
+    "sec:site-contact-officials/canadian-security-intelligence-service-csis": {
+      "file": "audio/ava/sec-site-contact-officials-canadian-security-intelligence-service-csis-dcca716c9cc2.mp3",
+      "hash": "dcca716c9cc2f81c6ec5b12e118a9624d7dcc533707e802844c87d12c3cab0d5",
+      "bytes": 52556,
+      "chars": 179
+    },
+    "sec:site-contact-officials/national-security-and-intelligence-committee-of-parliamentar": {
+      "file": "audio/ava/sec-site-contact-officials-national-security-and-intelligence-committee-of-parliamentar-e1b70cf677cf.mp3",
+      "hash": "e1b70cf677cf8b4fc44c7f56ae28dc77906298c78ccb859fd10a2166066db438",
+      "bytes": 60332,
+      "chars": 228
+    },
+    "sec:site-contact-officials/office-of-the-privacy-commissioner-of-canada": {
+      "file": "audio/ava/sec-site-contact-officials-office-of-the-privacy-commissioner-of-canada-ec494639b919.mp3",
+      "hash": "ec494639b919b4631f3d5c24cca90bca038bfa6eeb4685eaaf3bc5c3c5bc75af",
+      "bytes": 58700,
+      "chars": 226
+    },
+    "sec:site-contact-officials/central-intelligence-agency-cia": {
+      "file": "audio/ava/sec-site-contact-officials-central-intelligence-agency-cia-9fc1f424b49d.mp3",
+      "hash": "9fc1f424b49df74ac7421eaff98f1cba5c8303a24af0b9ae603abab3401687cb",
+      "bytes": 51788,
+      "chars": 191
+    },
+    "sec:site-contact-officials/national-security-agency-nsa": {
+      "file": "audio/ava/sec-site-contact-officials-national-security-agency-nsa-5f56cef97fec.mp3",
+      "hash": "5f56cef97fec8883cf54a97341ea09f4d5c4b3c39323e2bb0db04bc304c635d1",
+      "bytes": 38636,
+      "chars": 118
+    },
+    "sec:site-contact-officials/president-of-the-united-states": {
+      "file": "audio/ava/sec-site-contact-officials-president-of-the-united-states-0ada260cd70e.mp3",
+      "hash": "0ada260cd70e2117057879704300d86de193840b4a13c01f931fa75fe0d83f57",
+      "bytes": 75404,
+      "chars": 218
+    },
+    "sec:site-contact-officials/privacy-and-civil-liberties-oversight-board-pclob": {
+      "file": "audio/ava/sec-site-contact-officials-privacy-and-civil-liberties-oversight-board-pclob-2a896da86f14.mp3",
+      "hash": "2a896da86f149436a1de5782c7c1f2775d263f7b71918a403619cc4bc09718e6",
+      "bytes": 51980,
+      "chars": 187
+    },
+    "sec:site-contact-officials/congress-your-representative-and-senators": {
+      "file": "audio/ava/sec-site-contact-officials-congress-your-representative-and-senators-81a1c96ebeb2.mp3",
+      "hash": "81a1c96ebeb24d464589954585c652d32c98a52acab2ad0793044218c8861a3e",
+      "bytes": 52844,
+      "chars": 194
+    },
+    "sec:site-contact-officials/office-of-the-director-of-national-intelligence-odni": {
+      "file": "audio/ava/sec-site-contact-officials-office-of-the-director-of-national-intelligence-odni-524c4080d6f7.mp3",
+      "hash": "524c4080d6f72a66c4b29dfbc66ddacc42358f366fd96ac49726e3a89299a3df",
+      "bytes": 79916,
+      "chars": 271
+    },
+    "sec:site-shock-treatment/skin-shock-devices-used-on-disabled-children-and-young-peopl": {
+      "file": "audio/ava/sec-site-shock-treatment-skin-shock-devices-used-on-disabled-children-and-young-peopl-ffb99f4af28f.mp3",
+      "hash": "ffb99f4af28fe937da0f21fa45127294208be36be7f60140a9bd45202dc8cae6",
+      "bytes": 247148,
+      "chars": 892
+    },
+    "sec:site-shock-treatment/shock-as-punishment-and-control-in-institutions": {
+      "file": "audio/ava/sec-site-shock-treatment-shock-as-punishment-and-control-in-institutions-ccb8e71b14b6.mp3",
+      "hash": "ccb8e71b14b6f0d914a3cc33961db53c37bb6100dedae7a9f6ff7941b8d2a33a",
+      "bytes": 122060,
+      "chars": 457
+    },
+    "sec:site-shock-treatment/why-the-outcome-is-unknown-and-random": {
+      "file": "audio/ava/sec-site-shock-treatment-why-the-outcome-is-unknown-and-random-ba24f1d3fea3.mp3",
+      "hash": "ba24f1d3fea349bc24893a31a45cd1c76069d9bc4b3ebfbeac6a9806c27cbc72",
+      "bytes": 174188,
+      "chars": 653
+    },
+    "sec:site-shock-treatment/memory-loss-and-brain-effects-on-the-record": {
+      "file": "audio/ava/sec-site-shock-treatment-memory-loss-and-brain-effects-on-the-record-01729d11d2d2.mp3",
+      "hash": "01729d11d2d211b93a656df5d6c44b122dcf64328b1c6d038cf31ebb8886f8ea",
+      "bytes": 141740,
+      "chars": 506
+    },
+    "sec:site-shock-treatment/where-to-turn": {
+      "file": "audio/ava/sec-site-shock-treatment-where-to-turn-5951ff67cb07.mp3",
+      "hash": "5951ff67cb07e22c990460ae148b1805d42b94cae40f006806c0fda5edf91476",
+      "bytes": 80012,
+      "chars": 303
+    },
+    "sec:site-shock-treatment/mkultra-subproject-68-depatterning-at-the-allan-memorial-ins": {
+      "file": "audio/ava/sec-site-shock-treatment-mkultra-subproject-68-depatterning-at-the-allan-memorial-ins-0e42856339ab.mp3",
+      "hash": "0e42856339ab3fed9c1fdae8e965107ec48cb163c76944f7066a3384c0736770",
+      "bytes": 270764,
+      "chars": 920
+    },
+    "sec:site-cia-hollywood/walt-disney-and-the-fbi": {
+      "file": "audio/ava/sec-site-cia-hollywood-walt-disney-and-the-fbi-38147583b00b.mp3",
+      "hash": "38147583b00bdcd6e0bdad8bc54eec2873f4bbea55850fc828a2dc3aaef57f0c",
+      "bytes": 145484,
+      "chars": 487
+    },
+    "sec:site-cia-hollywood/a-fake-hollywood-film-as-a-cia-cover-the-canadian-caper-1980": {
+      "file": "audio/ava/sec-site-cia-hollywood-a-fake-hollywood-film-as-a-cia-cover-the-canadian-caper-1980-233f2c8e1ad4.mp3",
+      "hash": "233f2c8e1ad4f60e9a2e7d73a82cc47d3191c98b3b1d5d1efc11672a74dd5ec3",
+      "bytes": 106316,
+      "chars": 362
+    },
+    "sec:site-cia-hollywood/animal-farm-1954-a-cartoon-secretly-backed-by-the-cia": {
+      "file": "audio/ava/sec-site-cia-hollywood-animal-farm-1954-a-cartoon-secretly-backed-by-the-cia-138f72e6b6d0.mp3",
+      "hash": "138f72e6b6d090682ed6b6da5a0270f58fdf9084de9563eeb236262a882ab50a",
+      "bytes": 109676,
+      "chars": 386
+    },
+    "sec:site-cia-hollywood/project-mkultra-1953-1973": {
+      "file": "audio/ava/sec-site-cia-hollywood-project-mkultra-1953-1973-e6a754e6d84b.mp3",
+      "hash": "e6a754e6d84b900b4b331306ae173c41dca777ef03de5484ac03001597846622",
+      "bytes": 242924,
+      "chars": 759
+    },
+    "sec:site-cia-hollywood/the-cia-s-entertainment-liaison-and-script-help": {
+      "file": "audio/ava/sec-site-cia-hollywood-the-cia-s-entertainment-liaison-and-script-help-702102763c47.mp3",
+      "hash": "702102763c47f167d538bacf60c1d9467faf74e61e263e1050481a4d6f317b33",
+      "bytes": 124652,
+      "chars": 415
+    },
+    "sec:site-cia-hollywood/mind-control-themes-in-entertainment": {
+      "file": "audio/ava/sec-site-cia-hollywood-mind-control-themes-in-entertainment-bd243cde5d9b.mp3",
+      "hash": "bd243cde5d9bfc677afa362ede1399a1b1c5060ca25d3eeef9d1348cece708a1",
+      "bytes": 193004,
+      "chars": 720
+    },
+    "sec:site-cia-hollywood/journalists-project-mockingbird-and-the-family-jewels": {
+      "file": "audio/ava/sec-site-cia-hollywood-journalists-project-mockingbird-and-the-family-jewels-7c47df55148e.mp3",
+      "hash": "7c47df55148eaba21fce495e72f1468f6a5d9ad70c7c27766db07e7bd2a763bf",
+      "bytes": 143564,
+      "chars": 467
     }
   }
 }

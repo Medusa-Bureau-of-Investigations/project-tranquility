@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-17T19:44:54.741Z",
+  "unmapped_count": 0,
+  "points": [
+    {
+      "location": "United States",
+      "latitude": 39.8283,
+      "longitude": -98.5795,
+      "count": 2,
+      "statuses": {
+        "documented": 2
+      },
+      "source_ids": [
+        "SRC-001",
+        "SRC-002"
+      ]
+    }
+  ]
+}
