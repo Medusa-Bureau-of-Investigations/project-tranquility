@@ -363,10 +363,10 @@
       "chars": 7034
     },
     "page:mind-control": {
-      "file": "audio/ava/page-mind-control-a7e40a8ae83c.mp3",
-      "hash": "a7e40a8ae83c1539302a72c485b822c96a5c04516a7fca80cc3dba3989ec71da",
-      "bytes": 15971756,
-      "chars": 48033
+      "file": "audio/ava/page-mind-control-a86319905dbf.mp3",
+      "hash": "a86319905dbfa5916f7e5369ff52764e27387abd43b10a9e749ca247a977a536",
+      "bytes": 17563724,
+      "chars": 52677
     },
     "site:patents": {
       "file": "audio/ava/site-patents-37471def228a.mp3",
@@ -1969,6 +1969,18 @@
       "hash": "c2bfafb0cc7a94dc9bcd4795d7a084594a51d0910ab501ada9edb7fbb1ebe796",
       "bytes": 1491788,
       "chars": 5259
+    },
+    "sec:p:mind-control/mind-behavioral-control-without-frequencies": {
+      "file": "audio/ava/sec-p-mind-control-mind-behavioral-control-without-frequencies-32249e923297.mp3",
+      "hash": "32249e9232976dd2ac14b08caaf81f321b27c43237c0626c4592091f81a5f3c1",
+      "bytes": 1546124,
+      "chars": 4486
+    },
+    "sec:p:mind-control/mind-behavioral-control-without-frequencies-2": {
+      "file": "audio/ava/sec-p-mind-control-mind-behavioral-control-without-frequencies-2-a210f22dc8a4.mp3",
+      "hash": "a210f22dc8a40cb24d502b9a25a38926041bd81ace2f2034fac2270c766715bb",
+      "bytes": 1546124,
+      "chars": 4488
     }
   }
 }
