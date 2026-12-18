@@ -459,22 +459,22 @@
       "chars": 3583
     },
     "site:speculation": {
-      "file": "audio/ava/site-speculation-4d7a2afbc0b4.mp3",
-      "hash": "4d7a2afbc0b42236e7545b54fc16c7407c93748f72dca5f1a49d9f2179a1e010",
-      "bytes": 1511852,
-      "chars": 5346
+      "file": "audio/ava/site-speculation-6aab19404b79.mp3",
+      "hash": "6aab19404b79992d4608dc788913ead4a680329b0146dc5275f44e4362aaa024",
+      "bytes": 1760684,
+      "chars": 6305
     },
     "site:cosmic": {
-      "file": "audio/ava/site-cosmic-88207236f7d4.mp3",
-      "hash": "88207236f7d4c4e35f9e3eed3f9f856eec6d62e278977df3fbe5b52d6f053081",
-      "bytes": 337100,
-      "chars": 1103
+      "file": "audio/ava/site-cosmic-41ef6a6a8f9c.mp3",
+      "hash": "41ef6a6a8f9cd4826a3ed53bb8813f84bd0580d701490c7a11d3bcef3459b87e",
+      "bytes": 1826540,
+      "chars": 6363
     },
     "site:ions": {
-      "file": "audio/ava/site-ions-b793835ee4b2.mp3",
-      "hash": "b793835ee4b2c8edba488bcb190a406bba703053ce0bd616774b1df0b3d74e8e",
-      "bytes": 146636,
-      "chars": 455
+      "file": "audio/ava/site-ions-b6b937ce39b6.mp3",
+      "hash": "b6b937ce39b6872ccfc15aa07631ef4a3ad6a195a9d77b6fa6322e6b0cbc0735",
+      "bytes": 231308,
+      "chars": 724
     },
     "site:devices": {
       "file": "audio/ava/site-devices-016c20da0219.mp3",
@@ -1897,6 +1897,78 @@
       "hash": "99168144855fd7ff6eb6f1596f20954314ea32ff45b861938bd1962a6d10ddc8",
       "bytes": 387596,
       "chars": 1221
+    },
+    "sec:site-cosmic/we-build-simulations-ourselves": {
+      "file": "audio/ava/sec-site-cosmic-we-build-simulations-ourselves-2ffc1996a793.mp3",
+      "hash": "2ffc1996a7932766cd9665dec40ee773db0a5dbf7c04d737ec0b6acf9d1f3cd1",
+      "bytes": 52556,
+      "chars": 180
+    },
+    "sec:site-speculation/the-matrix-and-siphoning-knowledge": {
+      "file": "audio/ava/sec-site-speculation-the-matrix-and-siphoning-knowledge-97d5464cb64e.mp3",
+      "hash": "97d5464cb64eb50463956fba2096ba9d64662b49c4b6e8f1c5d9eec621efcaf8",
+      "bytes": 119372,
+      "chars": 442
+    },
+    "sec:site-cosmic/black-holes-as-a-building-block": {
+      "file": "audio/ava/sec-site-cosmic-black-holes-as-a-building-block-dc3d6d2829ff.mp3",
+      "hash": "dc3d6d2829ff098c2ab4fcaf4dc85778a0a1b97a41c94635dfe4bca523f8835a",
+      "bytes": 91532,
+      "chars": 331
+    },
+    "sec:site-cosmic/rendered-world-sound-stage-dome": {
+      "file": "audio/ava/sec-site-cosmic-rendered-world-sound-stage-dome-98308384b6d6.mp3",
+      "hash": "98308384b6d6ae183d5cb6d58518dc448470939a510e05dac0768cc97f6c6cb0",
+      "bytes": 142604,
+      "chars": 501
+    },
+    "sec:site-cosmic/breaking-out-of-the-matrix-and-information": {
+      "file": "audio/ava/sec-site-cosmic-breaking-out-of-the-matrix-and-information-d6fb98c7363b.mp3",
+      "hash": "d6fb98c7363bc9012662e72d4b28dfd59d80cd60c09f26bab10c960a9d71ed6e",
+      "bytes": 199532,
+      "chars": 783
+    },
+    "sec:site-cosmic/simulation-theory-and-the-matrix": {
+      "file": "audio/ava/sec-site-cosmic-simulation-theory-and-the-matrix-5958af05032d.mp3",
+      "hash": "5958af05032dd3276fff2ec0b40d579542db5d52e8d1843b486af6ac245dd9a2",
+      "bytes": 126956,
+      "chars": 456
+    },
+    "sec:site-cosmic/many-creators-or-machines-inside-machines": {
+      "file": "audio/ava/sec-site-cosmic-many-creators-or-machines-inside-machines-06ae9b49c7df.mp3",
+      "hash": "06ae9b49c7df85f93d6ce9b9b330d916bfaf24536eaeae493a9e103fb5667a37",
+      "bytes": 77900,
+      "chars": 283
+    },
+    "sec:site-speculation/why-the-skull-is-not-shielded-against-energy-weapons": {
+      "file": "audio/ava/sec-site-speculation-why-the-skull-is-not-shielded-against-energy-weapons-748c4abcf501.mp3",
+      "hash": "748c4abcf5017a40908faf022ea4095d9ebe5ae57dc1051d55c4edf747e4218f",
+      "bytes": 118412,
+      "chars": 472
+    },
+    "sec:site-cosmic/the-gala-x-y-is-just-illus-ion": {
+      "file": "audio/ava/sec-site-cosmic-the-gala-x-y-is-just-illus-ion-8af074c66d37.mp3",
+      "hash": "8af074c66d372f347fe5d235f6f5833c5b99b09eb0f12a80b24ea31bbc6533d9",
+      "bytes": 112940,
+      "chars": 354
+    },
+    "sec:site-cosmic/information-time-and-the-observer": {
+      "file": "audio/ava/sec-site-cosmic-information-time-and-the-observer-9b9cb81323eb.mp3",
+      "hash": "9b9cb81323eb8c3d73312360ffee0eea509168aa25b31aa5a053fa61594aa13b",
+      "bytes": 255212,
+      "chars": 832
+    },
+    "sec:site-cosmic/atoms-energy-frequency-information-the-hologram-picture": {
+      "file": "audio/ava/sec-site-cosmic-atoms-energy-frequency-information-the-hologram-picture-64d671f70e1f.mp3",
+      "hash": "64d671f70e1f4b22d7854efd7c883fa6b2f73700912c6a821b0e4d8cf84678f9",
+      "bytes": 425612,
+      "chars": 1493
+    },
+    "sec:site-cosmic/personal-cosmic-exploration-from-x": {
+      "file": "audio/ava/sec-site-cosmic-personal-cosmic-exploration-from-x-c2bfafb0cc7a.mp3",
+      "hash": "c2bfafb0cc7a94dc9bcd4795d7a084594a51d0910ab501ada9edb7fbb1ebe796",
+      "bytes": 1491788,
+      "chars": 5259
     }
   }
 }
