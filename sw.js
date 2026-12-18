@@ -1,5 +1,5 @@
 /* Medusa Guardian — offline cache for the static site. */
-const CACHE = "mg-shell-v18-0-14-live";
+const CACHE = "mg-shell-v18-0-15-live";
 const BASE = self.location.pathname.replace(/sw\.js$/, "");
 
 self.addEventListener("install", (event) => {
