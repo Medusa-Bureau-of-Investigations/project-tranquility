@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "generator": "Medusa Bureau of Investigations — Research Desk",
+    "generated_at": "2026-12-17T19:44:54.741Z",
+    "record_count": 2,
+    "editorial_notice": "Every record was approved by a human editor. Labels describe what each source establishes, not that every claim in it is proven. Personal accounts are not treated as proof of cause.",
+    "labels": {
+      "documented": "DOCUMENTED",
+      "reported": "REPORTED",
+      "investigation": "UNDER INVESTIGATION",
+      "alleged": "ALLEGED",
+      "speculative": "SPECULATIVE",
+      "unclear": "UNCLEAR"
+    }
+  },
+  "records": [
+    {
+      "id": "SRC-001",
+      "title": "Updated Assessment of Anomalous Health Incidents",
+      "url": "https://www.dni.gov/files/ODNI/documents/assessments/Updated_Assessment_of_Anomalous_Health_Incidents.pdf",
+      "source_type": "government",
+      "source_type_label": "Government file",
+      "published_date": "2023-03-01",
+      "status": "documented",
+      "status_label": "DOCUMENTED",
+      "location": "United States",
+      "latitude": 39.8283,
+      "longitude": -98.5795,
+      "tags": [
+        "AHI",
+        "government assessment",
+        "health"
+      ],
+      "what_source_establishes": "That the U.S. Intelligence Community published an updated assessment of anomalous health incidents, and what conclusions and confidence levels the assessing agencies stated in it.",
+      "uncertainty_notes": "An official assessment records the agencies' judgement at publication time. It does not settle every individual case, and agencies expressed differing confidence levels. Later investigations may revise it.",
+      "public_notes": "Primary government assessment. Record the findings precisely and preserve the distinction between reported experiences and causal conclusions.",
+      "is_personal_account": false,
+      "link_status": "unchecked",
+      "updated_at": "2026-12-17T19:44:53.744Z"
+    },
+    {
+      "id": "SRC-002",
+      "title": "Real-time decoding of question-and-answer speech from brain signals",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6667454/",
+      "source_type": "academic",
+      "source_type_label": "Academic paper",
+      "published_date": "2019-07-30",
+      "status": "documented",
+      "status_label": "DOCUMENTED",
+      "location": "United States",
+      "latitude": 39.8283,
+      "longitude": -98.5795,
+      "tags": [
+        "BCI",
+        "speech decoding",
+        "neuroscience"
+      ],
+      "what_source_establishes": "That a peer-reviewed study reported decoding of question-and-answer speech from implanted electrode (ECoG) recordings in consenting participants under clinical conditions.",
+      "uncertainty_notes": "Implanted electrodes, small participant group, constrained vocabulary. It does not establish remote or covert neural decoding.",
+      "public_notes": "Peer-reviewed research on brain-computer interfaces. Useful for the neural privacy and neurotechnology sections.",
+      "is_personal_account": false,
+      "link_status": "unchecked",
+      "updated_at": "2026-12-17T19:44:53.746Z"
+    }
+  ]
+}

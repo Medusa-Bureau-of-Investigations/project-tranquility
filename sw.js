@@ -1,5 +1,5 @@
 /* Medusa Guardian — offline cache for the static site. */
-const CACHE = "mg-shell-v17-4-25-live";
+const CACHE = "mg-shell-v18-0-11-live";
 const BASE = self.location.pathname.replace(/sw\.js$/, "");
 
 self.addEventListener("install", (event) => {
@@ -46,6 +46,8 @@ self.addEventListener("fetch", (event) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  // App downloads go straight to the network (never cached).
+  if (/\.apk$/i.test(url.pathname)) return;
   // Never cache audio or Range responses: a partial 206 stored as a full file plays as static.
   const audio = req.destination === "audio" || /\.(mp3|wav|ogg|m4a|aac)(\?|$)/i.test(url.pathname);
   if (audio || req.headers.get("range")) {
