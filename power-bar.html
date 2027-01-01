@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MBI Power Bar</title>
+<style>
+body{margin:0;background:#0c1410;color:#dfe;font:15px system-ui,sans-serif}
+header{padding:14px;background:#13241b;border-bottom:2px solid #b9a6e8;text-align:center}
+h1{margin:0;font-size:18px;color:#7dffb0}small{color:#b9a6e8}
+details{margin:10px;border:1px solid #2e5a40;border-radius:10px;background:#111d16}
+summary{padding:12px;font-weight:700;color:#7dffb0;cursor:pointer}
+.row{display:flex;align-items:center;gap:8px;padding:8px 12px;border-top:1px solid #1f3a2a}
+.row label{flex:1}.lv{font-size:11px;padding:2px 6px;border-radius:6px}
+.H{background:#5a1f1f;color:#ffb3b3}.M{background:#5a4a1f;color:#ffe6a3}.L{background:#1f4a2e;color:#a3ffc4}
+a.b{color:#0c1410;background:#7dffb0;text-decoration:none;padding:5px 9px;border-radius:7px;font-size:13px}
+p.n{margin:10px 14px;color:#b9a6e8;font-size:13px}
+.w{font-size:12px;color:#b9cbbf;padding:0 12px 9px 36px;line-height:1.45}
+.na{background:#5a1f1f;color:#ffb3b3;border-radius:5px;padding:1px 5px;font-weight:700}
+button.r{display:block;margin:10px auto;background:#b9a6e8;color:#0c1410;border:0;border-radius:8px;padding:8px 14px;font-weight:700}
+</style></head><body>
+<header><h1>POWER BAR</h1><small>Medusa Bureau of Investigations · 𝕄𝔹𝕀 CITIZENSLAW01 · Web S.I Tech division</small></header>
+<p class="n">Tick what you cut. Tap OPEN to go to the real phone setting. Ticks stay on this phone only.</p>
+<details open><summary>LIVE PHONE</summary><div id="lp"></div></details>
+<button class="r" id="ra">RESTORE ALL</button>
+<p class="n" id="k" style="color:#7dffb0;font-weight:700"></p><div id="c"></div>
+<p class="n">ONLY WHEN USED: set an app's Battery to Restricted. It then runs only when you open it.</p>
+<p class="n">Android does not let any web page or app turn off other apps by itself. OPEN takes you to the switch.</p>
+<script>const W={
+"android.intent.action.POWER_USAGE_SUMMARY":["Shows which apps drain battery","Find the worst app first","Nothing, it only shows"],
+"android.settings.BATTERY_SAVER_SETTINGS":["Slows background work","Battery lasts longer","Phone feels slower, notifications and sync can be late"],
+"android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS":["Pick which apps may run unrestricted","Keep draining apps optimized","If Seeker is optimized, background scans stop"],
+"android.settings.DATA_USAGE_SETTINGS":["Shows mobile data per app, sets limits","Stops hidden data drain","An app cut from mobile data will not update away from Wi-Fi"],
+"android.settings.DATA_ROAMING_SETTINGS":["Blocks data outside your network","Avoids roaming charges","No mobile data when travelling"],
+"android.settings.MANAGE_APPLICATIONS_SETTINGS":["Stop or restrict one app","Cuts apps you do not use","A stopped app misses alarms and messages until reopened"],
+"android.settings.USAGE_ACCESS_SETTINGS":["Lets an app read which app uses what","Needed for the what-is-doing-what list","That app can see your app usage times"],
+"android.settings.LOCATION_SOURCE_SETTINGS":["Turns GPS off","GPS is a big drain","Maps, Seeker ground spots and location sharing stop"],
+"android.settings.BLUETOOTH_SETTINGS":["Turns Bluetooth off","Less radio use, fewer devices see you","Speaker, watch and Seeker Bluetooth scan stop"],
+"android.settings.WIFI_SETTINGS":["Turns Wi-Fi off","Saves scan power away from home","Phone uses mobile data instead, Seeker Wi-Fi scan stops"],
+"android.settings.NFC_SETTINGS":["Turns NFC off","Rarely needed, one less radio","Tap to pay stops"],
+"android.settings.AIRPLANE_MODE_SETTINGS":["Turns all radios off","Biggest cut, nothing transmits","No calls, texts or data"],
+"android.settings.DISPLAY_SETTINGS":["Lowers brightness and screen timeout","The screen is often the top drain","Harder to read in sunlight"],
+"android.settings.SYNC_SETTINGS":["Stops accounts syncing in the background","Cuts data and battery","Mail, contacts and photos do not update until you sync"],
+"android.settings.APPLICATION_DEVELOPMENT_SETTINGS":["Limits background processes","Fewer apps running at once","Advanced menu, a wrong change can break apps"],
+"android.settings.NOTIFICATION_SETTINGS":["Turns app notifications off","Each one wakes the phone","You miss messages from that app"],
+"android.settings.SOUND_SETTINGS":["Cuts vibration and sounds","The vibration motor uses power","You may miss calls"],
+"android.settings.SECURITY_SETTINGS":["Shows apps with admin rights over your phone","Admin apps can block your own switches","Removing admin from a work or school app can stop that app"]};</script>
+
+<script>const NA={
+"android.settings.AIRPLANE_MODE_SETTINGS":"Turn off only Bluetooth, NFC or Location instead. Calls and texts keep working.",
+"android.settings.APPLICATION_DEVELOPMENT_SETTINGS":"Use Battery saver or restrict single apps instead. No risk of breaking apps.",
+"android.settings.DATA_ROAMING_SETTINGS":"Leave it off at home. Turn on only when you travel and need maps."};</script>
+
+<script>
+const D=[
+["BATTERY + ENERGY",[["Battery usage by app","android.intent.action.POWER_USAGE_SUMMARY","H"],["Battery saver","android.settings.BATTERY_SAVER_SETTINGS","H"],["Battery optimization per app","android.settings.IGNORE_BATTERY_OPTIMIZATION_SETTINGS","M"]]],
+["DATA DRAIN",[["Mobile data usage by app","android.settings.DATA_USAGE_SETTINGS","H"],["Data roaming","android.settings.DATA_ROAMING_SETTINGS","M"]]],
+["CPU + APPS",[["All apps (force stop, restrict)","android.settings.MANAGE_APPLICATIONS_SETTINGS","H"],["Usage access","android.settings.USAGE_ACCESS_SETTINGS","L"]]],
+["PHONE RADIOS",[["Location","android.settings.LOCATION_SOURCE_SETTINGS","H"],["Bluetooth","android.settings.BLUETOOTH_SETTINGS","M"],["Wi-Fi","android.settings.WIFI_SETTINGS","M"],["NFC","android.settings.NFC_SETTINGS","L"],["Airplane mode","android.settings.AIRPLANE_MODE_SETTINGS","H"]]],
+["SCREEN",[["Display (brightness, timeout)","android.settings.DISPLAY_SETTINGS","H"]]],
+["SYNC + BACKGROUND",[["Account sync","android.settings.SYNC_SETTINGS","M"],["Developer options (background limit)","android.settings.APPLICATION_DEVELOPMENT_SETTINGS","L"]]],
+["NOTIFICATIONS",[["Notification settings","android.settings.NOTIFICATION_SETTINGS","L"]]],
+["SOUND + VIBRATION",[["Sound settings","android.settings.SOUND_SETTINGS","L"]]],
+["ADMIN + SECURITY",[["Security (find Device admin apps)","android.settings.SECURITY_SETTINGS","M"]]]];
+const S=JSON.parse(localStorage.pb||"{}"),c=document.getElementById("c"),N={H:"HIGH",M:"MEDIUM",L:"LOW"};
+D.forEach(([t,r])=>{const d=document.createElement("details");d.innerHTML="<summary>"+t+"</summary>";
+r.forEach(([n,a,l])=>{const w=document.createElement("div");w.className="row";
+w.innerHTML='<input type="checkbox" id="'+a+'"'+(S[a]?" checked":"")+'><label for="'+a+'">'+n+'</label><span class="lv '+l+'">'+N[l]+'</span><a class="b" href="intent:#Intent;action='+a+';end">OPEN</a>';
+w.querySelector("input").onchange=e=>{S[a]=e.target.checked;localStorage.pb=JSON.stringify(S);K()};d.appendChild(w);if(W[a]){const x=document.createElement("div");x.className="w";x.innerHTML="WHY IT WANTS TO: "+W[a][0]+"<br>WHY IT SHOULD: "+W[a][1]+"<br>WHAT BAD HAPPENS IF YOU DO: "+W[a][2]+(NA[a]?"<br><span class=\"na\">NOT ADVISED</span> DO THIS INSTEAD: "+NA[a]:"");d.appendChild(x)}});c.appendChild(d)});
+function K(){const a=document.querySelectorAll("#c input"),t=[...a].filter(x=>x.checked).length;document.getElementById("k").textContent="CUT: "+t+" of "+a.length}K();
+document.getElementById("ra").onclick=()=>{if(!confirm("Untick everything? Then turn each setting back on with OPEN."))return;document.querySelectorAll("#c input").forEach(x=>{x.checked=false;S[x.id]=false});localStorage.pb=JSON.stringify(S);K()};
+function R(n,v){return '<div class="row"><label>'+n+'</label><b>'+v+'</b></div>'}
+function T(s){if(!isFinite(s)||s<=0)return "-";return Math.floor(s/3600)+"h "+Math.round(s%3600/60)+"m"}
+async function LP(){let h="";try{const b=await navigator.getBattery();h+=R("BATTERY",Math.round(b.level*100)+"%"+(b.charging?" charging":""));h+=R(b.charging?"TIME TO FULL":"TIME LEFT",T(b.charging?b.chargingTime:b.dischargingTime))}catch(e){h+=R("BATTERY","not shared by browser")}
+const c=navigator.connection;h+=c?R("CONNECTION",(c.type||"unknown")+" � "+(c.effectiveType||"-")+" class")+R("DATA SAVER",c.saveData?"ON":"OFF"):R("CONNECTION","not shared by browser");
+h+=R("CPU CORES",navigator.hardwareConcurrency||"-")+R("MEMORY",navigator.deviceMemory?"about "+navigator.deviceMemory+" GB":"-");
+let d=0;performance.getEntriesByType("navigation").concat(performance.getEntriesByType("resource")).forEach(x=>d+=x.transferSize||0);h+=R("THIS PAGE DATA",(d/1024).toFixed(1)+" KB");
+document.getElementById("lp").innerHTML=h}LP();setInterval(LP,30000);
+</script></body></html>
