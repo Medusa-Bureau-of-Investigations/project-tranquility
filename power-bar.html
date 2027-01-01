@@ -68,7 +68,7 @@ document.getElementById("ra").onclick=()=>{if(!confirm("Untick everything? Then 
 function R(n,v){return '<div class="row"><label>'+n+'</label><b>'+v+'</b></div>'}
 function T(s){if(!isFinite(s)||s<=0)return "-";return Math.floor(s/3600)+"h "+Math.round(s%3600/60)+"m"}
 async function LP(){let h="";try{const b=await navigator.getBattery();h+=R("BATTERY",Math.round(b.level*100)+"%"+(b.charging?" charging":""));h+=R(b.charging?"TIME TO FULL":"TIME LEFT",T(b.charging?b.chargingTime:b.dischargingTime))}catch(e){h+=R("BATTERY","not shared by browser")}
-const c=navigator.connection;h+=c?R("CONNECTION",(c.type||"unknown")+" · "+(c.effectiveType||"-")+" class")+R("DATA SAVER",c.saveData?"ON":"OFF"):R("CONNECTION","not shared by browser");
+const c=navigator.connection;h+=c?R("CONNECTION",(c.type||"unknown")+" Â· "+(c.effectiveType||"-")+" class")+R("DATA SAVER",c.saveData?"ON":"OFF"):R("CONNECTION","not shared by browser");
 h+=R("CPU CORES",navigator.hardwareConcurrency||"-")+R("MEMORY",navigator.deviceMemory?"about "+navigator.deviceMemory+" GB":"-");
 let d=0;performance.getEntriesByType("navigation").concat(performance.getEntriesByType("resource")).forEach(x=>d+=x.transferSize||0);h+=R("THIS PAGE DATA",(d/1024).toFixed(1)+" KB");
 document.getElementById("lp").innerHTML=h}LP();setInterval(LP,30000);
